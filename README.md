@@ -1,6 +1,6 @@
 # Password Manager Mini Project
 
-Create a password manager using dictionaries that can:
+Using a dictionary, create a password manager that can:
 
   1. Add a new website with a username and password.
   2. Retrieve login info for a specific website.
